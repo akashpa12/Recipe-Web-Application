@@ -1,0 +1,43 @@
+.loginbox{
+    background-color: rgb(247, 247, 247,0.5);
+    width: 640px;
+    height: 360px;
+    border-radius: 5px;
+}
+.loginbox h1{             
+    margin-top: 20px;
+    padding-left: 30px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+.input1{
+    margin-left: 180px;
+    
+}
+.input1 input{
+    outline: none;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+
+}
+.input2{
+    margin-left: 180px;
+}
+
+.input2 input{
+    outline: none;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+}
+.btn{
+    margin-left: 190px;
+}
+
+.logback{
+    background-image: url("/src/Images/bgImg2.jpg");
+    background-size: cover;
+    background-position: center
+}

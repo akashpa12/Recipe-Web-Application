@@ -1,0 +1,69 @@
+.addblog{
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    background-color: rgb(215, 210, 210,0.5);
+    /* backdrop-filter: blur(3px) saturate(130%); */
+}
+.maindiv_add_blog{
+    width: 100%;
+}
+
+.blogText{
+    text-align: center;
+}
+
+.blogTextArea{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.blogButton{
+    text-align: center;
+    margin-top: 20px;
+    
+}
+
+.blogButton .button {
+  width: 40%;
+  padding: 12px;
+  background: #ff5722;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.button:hover{
+    background-color: #6e483c;
+}
+.addblog textarea {
+  width: 90%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+  
+}
+
+.addblog input{
+    width: 60%;
+    padding: 10px;
+    border-radius: 8px;
+     border: 1px solid #ddd;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    outline: none;
+    resize: none;
+}
+
+.addblogBackimg{
+    background-image: url("/src/Images/bgImg8.jpg");
+    background-size: cover;
+    background-position: center
+}

@@ -1,0 +1,36 @@
+.registerBox {
+    
+    background-color: rgb(247, 247, 247,0.5);
+    width: 490px;
+    height: 100vh;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.1);  
+}
+
+.registerBox h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    margin-top: 30px;
+    padding-left: 10px;
+}
+
+.reginput{
+    margin-left: 100px;
+}
+
+.regback{
+    background-image: url("/src/Images/bgImg1.jpg");
+    backdrop-filter: blur(10vh); 
+    -webkit-backdrop-filter: blur(10px);
+     background-size: cover;
+    background-position: center;
+    
+   
+
+}
+.reginput input{
+    border: 1px solid white;
+    outline: none;
+    width: 60%;
+    border-radius: 5px;
+}

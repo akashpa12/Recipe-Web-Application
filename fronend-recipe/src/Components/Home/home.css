@@ -1,0 +1,97 @@
+
+
+/* .col,.col-1,.col-2,.col-3,.col-4,.col-5,.col-6,.col-7,.col-8,.col-9,.col-10,.col-11,.col-12,.col-sm-4,.col-md-4,.col-sm-12,.col-md-12,.col-lg-12,.col-xl-12,.col-xxl-12{
+    background-color: bisque;
+    width: 50%;
+} */
+.rightbox{
+    background-image: url("/src/Images/bdImg5.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.leftbox{
+    /* background-color:blueviolet; */
+    background-image: url("/src/Images/bgIm4.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.firstHead{
+    margin-top: 200px;
+    margin-left: 1px;
+    font-size: 80px;
+    color: white;
+    
+}
+.firstHead2{
+    font-size: 160px;
+    color: white;
+    margin-left: 18px
+}
+
+.firstHeadRight{
+    margin-top: 200px;
+    font-size: 80px;
+    color: #000;
+}
+
+.firstHeadRight2{
+    font-size: 170px;
+    margin-right: 18px;
+}
+
+.row{
+    height: 100vh;
+}
+
+/* FOOTER DESIN */
+.footer{
+    height: 800px;
+    width: 100%;
+    background-color: #000;
+    margin-left: 0px;
+}
+.foothead{
+    margin-top: 30px;
+}
+.foota{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 160px;
+}
+.instagram {
+    color: white;
+     font-size: 50px;
+    
+}
+.twitter{
+    color: white;
+    font-size: 50px;
+}
+.facebook{
+    color: white;
+     font-size: 50px;
+}
+.socialMedia{
+    width: 200px;
+    height: 80px;
+    margin-left: 150px;
+    margin-top: 30px;
+}
+.footerp{
+    color: white;
+    font-style: italic;
+}
+.footerMail{
+    width: 140px;
+    height: 30px;
+    margin-left: 170px;
+}
+
+.footerLink_a{
+    color: white;
+    text-decoration: none;
+}

@@ -1,0 +1,61 @@
+.aboutrow{
+    height: 250vh;
+}
+
+.Rabout{
+    background-color: black;
+    
+}
+
+.Labout{
+    background-color: black;
+  
+}
+
+
+
+.leftVideo {
+  margin-top: 200px;
+  margin-left: 90px;
+  width: 50%;
+  height: 30%;
+  position: relative; /* Needed for absolute positioning of video */
+  overflow: hidden;
+  border-radius: 12px; /* Optional rounded corners */
+}
+
+.leftVideo video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90%;
+  object-fit: cover; /* Ensures video fills container without stretching */
+}
+
+.aboutHead{
+    margin-left: 120px;
+}
+
+.rightContend{
+    margin-top: 200px;
+}
+
+.aboutRlist{
+    margin-left: 130px;
+}
+
+.aboutRimg {
+  width: 100%;
+  height: 400px;        /* takes full height of parent */
+  position: relative;
+  overflow: hidden;    /* hide any overflow */
+  border-radius: 12px; /* optional rounded corners */
+}
+
+.aboutRimg img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;   /* fills div without stretching, may crop */
+  display: block;      /* removes unwanted bottom gap */
+}
